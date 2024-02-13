@@ -1,4 +1,4 @@
-
+![Logo Somhackathon 2024](https://github.com/SomHackathon-2024/ReadMe-Organitzacio/blob/main/logo_som24petit.png)
 
 La [Som Hackathon](https://somhackathon.tecnocampus.cat) és un esdeveniment creatiu i formatiu on viuràs una experiència emprenedora treballant amb equips multidisciplinaris i guiat per mentors i experts. Es celebrarà els dies 16, 17 i 18 d'Abril de 2021, de forma 100% en línia. En podeu llegir les bases de participació [aquí](https://somhackathon.tecnocampus.cat/bases-de-participacio-som-hackathon/).
 
@@ -12,6 +12,9 @@ En aquest espai hi trobareu tota la informació que necessiteu com a participant
 ***
 
 ### GitHub
+**Imprescindible per lliurar el projecte!!!**
+
+
 El GitHub és una plataforma de compartició de repositoris [git](https://git-scm.com/). Entenent per repositori un conjunt de fitxers que poden ser tant de codi, com de documentació, com d'imatges o qualsevol altre tipus. El GitHub és una plataforma que us permet tenir tants repositoris públics com vulgueu. 
 
 El Git és un sistema de control de versions que facilita que un equip de persones treballin sobre el mateix codi (o altre tipus de document). Segurament, en aquest moment, és el sistema de control de versions que més s’usa a les empreses de software.
@@ -77,4 +80,76 @@ A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon.
 |13:30|Deliberació del jurat |
 |14:00|Foto oficial i lliurament de premis |
 |14:30|Cloenda | 
+
+## Criteris de Valoració
+
+* **DIMENSIÓ EMPRENEDORIA:** Grau d’innovació, capacitat transformadora i impacte social de la proposta
+   * El projecte aporta una solució al repte?
+   * És un projecte innovador i/o disruptiu?
+   * Pot ser d'utilitat per a entitats o actors de Turisme del territori?
+   * Hi ha un estudi de sostenibilitat, impacte ambiental i considera el canvi climàtic? 
+   * És un projecte viable econòmicament? Quin model de negoci hi ha darrera? Cicle de vida i continuïtat
+* **DIMENSIÓ TECNOLOGIA:** Complexitat i qualitat tècnica de la proposta i ús de dades obertes
+   * Disposen d'un prototip? Operatiu?
+   * Quin grau de complexitat tècnica té el projecte? 
+   * Quin grau de desenvolupament tècnic ha assolit?
+   * És un projecte viable tecnològicament?
+   * Té en compte els aspectes legals de privacitat i protecció de dades?
+* **DIMENSIÓ PROCOMÚ:** Ús de dades obertes i d’eines de col·laboració procomú en la proposta
+   * Utilitzen software obert i lliure?
+   * Utilitzen i/o generen dades obertes reals?
+   * És un projecte que potencia la col·laboració front la competitivitat?
+   * És un projecte escalable? És un projecte aplicable a Mataró i replicable en d'altres municipis? 
+   * Té en compte la diversitat dels usuaris i és respectuós?
+* **DIMENSIÓ ECONOMIA SOCIAL:** Incorporació de la dimensió social i impacte social"
+   * Té un impacte social positiu?
+   * Fa una aportació al turista?
+   * Pot ser una eina útil per millorar la gestió de la qualitat de vida dels ciutadans i ciutadanes?
+   * Fomenta la participació ciutadana? Cobenefici ciutadans/turistes
+   * És un projecte col·lectiu i col.laboratiu (treball en equip)?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
